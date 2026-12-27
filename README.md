@@ -10,7 +10,7 @@ Aqui no GitHub ficam os programas que faço para deixar o meu PC do jeito que eu
 
 ### [Smooth](https://github.com/icadux/smooth)
 
-Minha versão de uma barra para o Windows 11, que fica no lugar da barra de tarefas, do menu Iniciar e do Alt+Tab. É feita em Rust e parte do projeto [fursonek/smooth](https://github.com/fursonek/smooth).
+Minha versão de uma barra para o Windows 11, que fica no lugar da barra de tarefas, do menu Iniciar e do Alt+Tab. É feita em Rust, a partir do projeto [fursonek/smooth](https://github.com/fursonek/smooth).
 
 O que esta versão tem a mais:
 
