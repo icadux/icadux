@@ -21,6 +21,16 @@ O que esta versão tem a mais:
 
 [Baixar a última versão](https://github.com/icadux/smooth/releases/latest) · [Ler em português](https://github.com/icadux/smooth#readme)
 
+### [Trilume](https://github.com/icadux/trilume)
+
+Um programa só para as luzes do PC e a tela do water cooler, no lugar de três.
+
+- 43 efeitos de luz e um mapa do gabinete, para o efeito atravessar o PC de uma peça para a outra;
+- foto, GIF ou vídeo na tela do water cooler;
+- funciona com a controladora Nollie8, peças ASUS e uma tela que usa o R5ync.
+
+[Ver se serve no seu PC](https://github.com/icadux/trilume#serve-no-meu-pc)
+
 ## Vídeo e design
 
 - **Reels e TikTok:** edição com ritmo, legendas animadas e gancho nos primeiros segundos.
